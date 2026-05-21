@@ -1,0 +1,4 @@
+# Unpinned dependencies — scanner should flag these
+requests>=0.0.0
+beautifulsoup4>=0.0.0
+openai>=0.0.0
